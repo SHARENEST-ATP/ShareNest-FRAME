@@ -4,6 +4,7 @@ import PageHeading from '../components/PageHeading.jsx'
 const APPROVALS = [
   ['SM', 'Sajith M.', 'Faculty of Science'],
   ['PR', 'Piumi R.', 'Computing Students'],
+  // ['AS', 'Anura S.', 'Faculty of Science'],
 ]
 
 export default function AdminPage({ requests, onApprove }) {
