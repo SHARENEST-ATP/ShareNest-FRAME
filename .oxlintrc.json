@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "oxc", "typescript", "unicorn"],
+  "ignorePatterns": ["legacy-static/**", "dist/**"],
+  "categories": { "correctness": "warn" },
+  "env": { "browser": true }
+}

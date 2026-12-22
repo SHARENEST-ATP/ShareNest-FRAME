@@ -1,0 +1,164 @@
+/* ShareNest — Moonlight Blue
+   The single brand palette for the whole product. Colours are sampled from the
+   ShareNest moonlit-sky reference image: deep night navy, royal blue and
+   moonlight pale blue. Everything in styles.css reads from these tokens, so a
+   future rebrand only has to touch this file. */
+
+:root {
+  color-scheme: light;
+
+  /* ---- raw brand ramp (from the reference sky) ---- */
+  --night-900:#01032a;   /* deepest night */
+  --night-800:#050a28;
+  --night-700:#020747;
+  --night-600:#050f4f;
+  --night-500:#0b1f72;
+  --royal-700:#041174;
+  --royal-600:#07249e;
+  --royal-500:#0d34a4;
+  --royal-400:#1144b9;
+  --royal-300:#1a58c7;
+  --azure-400:#2b70d1;
+  --azure-300:#3b98e5;
+  --moon-200:#89bae5;
+  --moon-100:#c9ddff;
+
+  /* ---- surfaces ---- */
+  --page:#f4f7fd;
+  --page-tint:radial-gradient(1100px 620px at 86% -12%, #e6eefc 0%, rgba(230,238,252,0) 62%),
+              radial-gradient(900px 520px at -8% 6%, #eaf1fe 0%, rgba(234,241,254,0) 58%);
+  --surface:#ffffff;
+  --surface-2:#f9fbff;
+  --soft:#eaf1fc;
+  --border:#dde6f5;
+  --border-soft:#e8eefa;
+
+  /* ---- ink ---- */
+  --text:#0d1830;
+  --text-secondary:#334a6d;
+  --muted:#6a809f;
+  --muted-light:#93a6c0;
+
+  /* ---- primary ---- */
+  --primary:#1144b9;
+  --primary-hover:#0d34a4;
+  --primary-ink:#0b1f72;
+  --primary-soft:#eaf1fe;
+  --primary-soft-hover:#d9e6fc;
+  --primary-light:#c9ddff;
+
+  /* ---- hero / moonlit sky ---- */
+  --hero-1:#01032a;
+  --hero-2:#0b1f72;
+  --hero-3:#2b70d1;
+  --hero-accent:#89bae5;
+  --hero-sub:#c3d7f2;
+  --hero-kicker:#8fb8e8;
+
+  /* ---- state ---- */
+  --focus:#3b98e5;
+  --positive:#0f7a63;
+  --positive-bg:#e2f5ef;
+  --notice:#8a6420;
+  --notice-bg:#fdf2dd;
+  --danger:#b4455c;
+
+  /* ---- elevation ---- */
+  --shadow:rgba(8, 24, 68, .10);
+  --shadow-sm:0 1px 2px rgba(8,24,68,.05), 0 2px 8px rgba(8,24,68,.04);
+  --shadow-md:0 2px 6px rgba(8,24,68,.05), 0 14px 32px rgba(8,24,68,.08);
+  --shadow-lg:0 4px 10px rgba(8,24,68,.06), 0 28px 70px rgba(8,24,68,.14);
+  --shadow-hero:0 26px 70px rgba(4, 14, 54, .30);
+
+  /* ---- motion ---- */
+  --ease:cubic-bezier(.22,.68,0,1);
+  --fast:.16s var(--ease);
+  --slow:.38s var(--ease);
+
+
+  /* ---- surface helpers ---- */
+  --sidebar-bg:linear-gradient(180deg, rgba(255,255,255,.96), rgba(249,251,255,.92));
+  --topbar-bg:rgba(255,255,255,.76);
+  --scroll-thumb:#c8d6ea;
+  --danger-bg:#fdeef1;
+  --tint-lilac:#e9eaff;       --tint-lilac-ink:#4b4fc4;
+  --tint-peach:#e3f1fd;       --tint-peach-ink:#2b70d1;
+  --tint-blue:#dde9fb;        --tint-blue-ink:#0d34a4;
+
+  /* ---- shape ---- */
+  --r-sm:10px;
+  --r-md:14px;
+  --r-lg:18px;
+  --r-xl:24px;
+}
+
+
+/* ---------------------------------------------------------- dark ----
+   Night mode. Same brand ramp, inverted surfaces. Toggled from the
+   profile menu; <html data-mode="dark">. */
+
+:root[data-mode="dark"] {
+  color-scheme: dark;
+
+  --page:#070c1a;
+  --page-tint:radial-gradient(1100px 620px at 86% -12%, rgba(43,112,209,.16) 0%, rgba(43,112,209,0) 62%),
+              radial-gradient(900px 520px at -8% 6%, rgba(17,68,185,.14) 0%, rgba(17,68,185,0) 58%);
+  --surface:#101a30;
+  --surface-2:#16213b;
+  --soft:#1b2843;
+  --border:#263553;
+  --border-soft:#1f2c47;
+
+  --text:#eaf1ff;
+  --text-secondary:#bdcce8;
+  --muted:#8fa3c4;
+  --muted-light:#6e82a4;
+
+  --primary:#78a6ff;
+  --primary-hover:#9cbeff;
+  --primary-ink:#a9c6ff;
+  --primary-soft:#1c2c4d;
+  --primary-soft-hover:#243a63;
+  --primary-light:#2c4470;
+
+  --hero-1:#01032a;
+  --hero-2:#0b1f72;
+  --hero-3:#1f5bb4;
+  --hero-accent:#9cc6ef;
+  --hero-sub:#b9cfed;
+  --hero-kicker:#7fa9dc;
+
+  --focus:#6fb4f0;
+  --positive:#6ddcb6;
+  --positive-bg:#15382f;
+  --notice:#f0c177;
+  --notice-bg:#3b2d16;
+  --danger:#ff8ea3;
+  --danger-bg:#3a1b25;
+
+  --shadow:rgba(0,0,0,.50);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.30), 0 2px 8px rgba(0,0,0,.24);
+  --shadow-md:0 2px 6px rgba(0,0,0,.34), 0 14px 32px rgba(0,0,0,.40);
+  --shadow-lg:0 4px 10px rgba(0,0,0,.36), 0 28px 70px rgba(0,0,0,.56);
+  --shadow-hero:0 26px 70px rgba(0,0,0,.60);
+
+  --sidebar-bg:linear-gradient(180deg, rgba(14,23,42,.96), rgba(11,18,34,.94));
+  --topbar-bg:rgba(10,17,33,.78);
+  --scroll-thumb:#2b3b5c;
+
+  --tint-lilac:#262a52;       --tint-lilac-ink:#b3b8ff;
+  --tint-peach:#1c3148;       --tint-peach-ink:#8ec6f5;
+  --tint-blue:#1b2c4f;        --tint-blue-ink:#9dbcff;
+}
+
+/* dark-mode corrections for the few places that assume a white page */
+:root[data-mode="dark"] .btn-primary { color: #0a1324; }
+:root[data-mode="dark"] .category-tabs button.selected { color: #0a1324; }
+:root[data-mode="dark"] .card-arrow:hover,
+:root[data-mode="dark"] .approval button:hover { color: #0a1324; }
+:root[data-mode="dark"] .toast { color: #eaf1ff; }
+:root[data-mode="dark"] .avatar { color: #16213b; }
+:root[data-mode="dark"] .brand-icon { background: #f4f7fd; }
+:root[data-mode="dark"] .auth-brand img { background: #f4f7fd; }
+:root[data-mode="dark"] .trust-panel,
+:root[data-mode="dark"] .sidebar-tip { border: 1px solid var(--border); }
