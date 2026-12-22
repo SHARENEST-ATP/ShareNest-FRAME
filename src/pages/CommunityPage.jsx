@@ -45,7 +45,7 @@ export default function CommunityPage({ onCreate }) {
             <div>
               <Icon name="users" size={15} />
               {members}
-              <Icon name="check-circle-2" size={15} className="group-check" />
+              <Icon name="check-circle-2" size={16} className="group-check" />
             </div>
           </div>
         ))}
